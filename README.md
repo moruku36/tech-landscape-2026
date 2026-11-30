@@ -10,6 +10,8 @@ Evidence cutoff: **2026-10-31**. Initial verification: **2026-11-07 (JST)**; lim
 
 ## Start here
 
+- [2026 conference survey](conferences/INDEX.md) — organizer index, event dates, source material and evidence status.
+
 - **What arrived, month by month** → [Timeline](#timeline)
 - **Reading by theme** → [Browse by topic](#browse-by-topic)
 - **What it all means** → [2026 thesis](#2026-thesis), [Architecture model](#architecture-model), and the [cross-source analysis](analysis/cross-report-trends.md)
@@ -17,6 +19,16 @@ Evidence cutoff: **2026-10-31**. Initial verification: **2026-11-07 (JST)**; lim
 ## Timeline
 
 Newest first. Dates are each source's **publication date** (reports) or **event dates** (conferences), taken from the notes' own frontmatter. Publication date is not the observation period — see the warning in [analysis/trend-timeline.md](analysis/trend-timeline.md).
+
+### 2026-11
+
+- 2026-11-30 → 2026-12-04 — [AWS re:Invent 2026](conferences/20-aws-reinvent.md) ([JA](conferences/20-aws-reinvent.ja.md)) — Dates / preview only
+- 2026-11-30 → 2026-12-03 — [NVIDIA GTC Washington, D.C. 2026](conferences/23-nvidia-gtc-dc.md) ([JA](conferences/23-nvidia-gtc-dc.ja.md)) — Dates / preview only
+- 2026-11-29 — [GDG DevFest Tokyo 2026](conferences/32-gdg-devfest-tokyo.md) ([JA](conferences/32-gdg-devfest-tokyo.ja.md))
+- 2026-11-18 → 2026-11-19 — [CloudNative Days Winter 2026](conferences/19-cloudnative-days-winter.md) ([JA](conferences/19-cloudnative-days-winter.ja.md))
+- 2026-11-17 → 2026-11-20 — [Microsoft Ignite 2026](conferences/18-microsoft-ignite.md) ([JA](conferences/18-microsoft-ignite.ja.md))
+- 2026-11-15 to 2026-11-19 — [ACM CCS 2026](conferences/16-acm-ccs-2026.md) ([JA](conferences/16-acm-ccs-2026.ja.md))
+- 2026-11-09 to 2026-11-12 — [KubeCon + CloudNativeCon North America 2026](conferences/17-kubecon-na-2026.md) ([JA](conferences/17-kubecon-na-2026.ja.md))
 
 ### 2026-10
 
@@ -97,6 +109,9 @@ Newest first. Dates are each source's **publication date** (reports) or **event 
 - AI-related evidence in the timeline: Akamai Agentic Threat Landscape (2026-09), Akamai Apps/APIs/AI (2026-03), Check Point (2026-01)
 
 ### Conferences
+
+- 2026-11-15 to 2026-11-19 — [ACM CCS 2026](conferences/16-acm-ccs-2026.md) ([JA](conferences/16-acm-ccs-2026.ja.md))
+- 2026-11-09 to 2026-11-12 — [KubeCon + CloudNativeCon North America 2026](conferences/17-kubecon-na-2026.md) ([JA](conferences/17-kubecon-na-2026.ja.md))
 
 Newest event start date first (venue-local dates). New AWS/Azure/GCP/OCI/OpenAI/Anthropic/Google/NVIDIA/Meta/GitHub notes are bilingual.
 
