@@ -11,6 +11,7 @@
 | 主催 | 現地会期 | ノート | 分野 | 証拠区分 |
 |---|---|---|---|---|
 | ACM | 2026-11-15 → 2026-11-19 | [ACM CCS](16-acm-ccs-2026.ja.md) | Security | 既存ノート |
+| Agentic AI Foundation / Linux Foundation | 2026-09-10 → 2026-09-11 | [AGNTCon + MCPCon Japan 2026](36-agntcon-mcpcon-japan.ja.md) | Agent infrastructure · MCP | 公式アーカイブ確認 |
 | Amazon | 2026-09-28 → 2026-09-30 | [Amazon Ads unBoxed 2026](27-amazon-unboxed.ja.md) | Advertising · AI | 公式発表・事後資料 |
 | Amazon | 2026-09-22 → 2026-09-24 | [Amazon Accelerate 2026](26-amazon-accelerate.ja.md) | Commerce · AI | 公式発表・事後資料 |
 | Amazon | 2026-06 | [Amazon Delivering the Future 2026](34-amazon-delivering-the-future.ja.md) | Robotics · Logistics | 公式発表・事後資料 |
@@ -20,7 +21,7 @@
 | Anthropic | 2026-06-10 | [Code with Claude Tokyo 2026](30-anthropic-code-with-claude-tokyo.ja.md) | AI · Developer tools | プログラム・概要 |
 | Anthropic | 2026-05-19 | [Code with Claude London 2026](29-anthropic-code-with-claude-london.ja.md) | AI · Developer tools | プログラム・概要 |
 | Anthropic | 2026-05-06 | [Code with Claude San Francisco](08-anthropic-code-with-claude-2026.ja.md) | AI · Developer tools | 既存ノート |
-| CloudNative Days | 2026-11-18 → 2026-11-19 | [CloudNative Days Winter 2026](19-cloudnative-days-winter.ja.md) | Cloud native · AI · Security | プログラム・概要 |
+| CloudNative Days | 2026-11-18 → 2026-11-19 | [CloudNative Days Winter 2026](19-cloudnative-days-winter.ja.md) | Cloud native · AI · Security | 概要・登壇者スライド（一部） |
 | CNCF / Linux Foundation | 2026-11-09 → 2026-11-12 | [KubeCon + CloudNativeCon North America](17-kubecon-na-2026.ja.md) | Cloud native · AI · Security | 既存ノート |
 | CNCF / Linux Foundation | 2026-07-28 → 2026-07-30 | [KubeCon + CloudNativeCon Japan 2026](33-kubecon-japan.ja.md) | Cloud native | プログラム・概要 |
 | GDG Tokyo (community) | 2026-11-29 | [GDG DevFest Tokyo 2026](32-gdg-devfest-tokyo.ja.md) | AI · Developer tools | プログラム・概要 |
@@ -32,6 +33,7 @@
 | Meta | 2026-09-23 → 2026-09-24 | [Meta Connect](12-meta-connect-2026.ja.md) | Devices · AI | 既存ノート |
 | Microsoft | 2026-11-17 → 2026-11-20 | [Microsoft Ignite 2026](18-microsoft-ignite.ja.md) | Cloud · AI · Security | 公式発表・事後資料 |
 | Microsoft | 2026-06-02 → 2026-06-03 | [Microsoft Build](10-microsoft-build-2026.ja.md) | Cloud · AI | 既存ノート |
+| Microsoft | 2026-03-24 | [Microsoft AI Tour Tokyo 2026](35-microsoft-ai-tour-tokyo.ja.md) | Enterprise AI · Developer tools | 公式アーカイブ確認 |
 | NVIDIA | 2026-11-30 → 2026-12-03 | [NVIDIA GTC Washington, D.C. 2026](23-nvidia-gtc-dc.ja.md) | AI infrastructure · Physical AI | 会期・事前情報のみ |
 | NVIDIA | 2026-10-20 → 2026-10-22 | [NVIDIA GTC Berlin 2026](21-nvidia-gtc-berlin.ja.md) | AI infrastructure | 公式発表・事後資料 |
 | NVIDIA | 2026-06-01 → 2026-06-04 | [NVIDIA GTC Taipei at COMPUTEX 2026](22-nvidia-gtc-taipei.ja.md) | AI infrastructure | プログラム・概要 |

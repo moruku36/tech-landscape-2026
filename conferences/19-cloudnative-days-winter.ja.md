@@ -2,7 +2,7 @@
 event: "CloudNative Days Winter 2026"
 date: "2026-11-18 → 2026-11-19"
 organizer: "CloudNative Days"
-evidence_type: "program"
+evidence_type: "Program and selected presenter slides"
 primary_source: "https://cloudnativedays.jp/cndw2026"
 evidence_cutoff: "2026-11-30"
 last_verified: "2026-11-30"
@@ -13,7 +13,7 @@ language: "ja"
 
 [English](19-cloudnative-days-winter.md)
 
-**資料の確認状況:** プログラム・概要
+**資料の確認状況:** プログラム・登壇者公開スライド（一部）
 
 ## 内容と実務上の読みどころ
 
@@ -26,6 +26,13 @@ language: "ja"
 - **エージェント評価:** 最終回答だけでなく、どのツールをどの順に使ったか、模擬と本番の違い、更新後の劣化も見る。
 
 実務では、成功の自己申告ではなくツールのログや成果物で検証する。上記は公開概要に基づき、録画での実演結果は確認していない。
+
+### 確認した登壇者スライド（11月19日）
+
+- [青木氏の資料](https://speakerdeck.com/hoyo/ai-governance-mcp-proxy-otel)（11月18日公開）は、監査用の元ログと日常分析向けに秘匿化したデータを分離し、SaaS操作を利用者の権限に結び付ける設計を紹介する。
+- [三方氏の資料](https://speakerdeck.com/chmikata/20261119-cndw2026-artifactattestations)（11月17日公開）は、イメージのダイジェストとCIの来歴を結び付け、来歴の証明とは別にデプロイ時点で許可条件を適用する構成を紹介する。証明があるだけでテストの正しさまで保証されるわけではない。
+
+[主催者のトーク一覧](https://event.cloudnativedays.jp/cndw2026/talks)には講演別の資料・録画情報がある。上記は公開スライドを確認したもので、録画を全編確認したものではない。
 
 ## 確認範囲
 

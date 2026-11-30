@@ -11,6 +11,7 @@ Checked November 30, 2026. Covers flagship annual events and major regional edit
 | Organizer | Local dates | Note | Topics | Evidence |
 |---|---|---|---|---|
 | ACM | 2026-11-15 → 2026-11-19 | [ACM CCS](16-acm-ccs-2026.md) | Security | Existing note |
+| Agentic AI Foundation / Linux Foundation | 2026-09-10 → 2026-09-11 | [AGNTCon + MCPCon Japan 2026](36-agntcon-mcpcon-japan.md) | Agent infrastructure · MCP | Organizer archive verified |
 | Amazon | 2026-09-28 → 2026-09-30 | [Amazon Ads unBoxed 2026](27-amazon-unboxed.md) | Advertising · AI | Official announcement / recap |
 | Amazon | 2026-09-22 → 2026-09-24 | [Amazon Accelerate 2026](26-amazon-accelerate.md) | Commerce · AI | Official announcement / recap |
 | Amazon | 2026-06 | [Amazon Delivering the Future 2026](34-amazon-delivering-the-future.md) | Robotics · Logistics | Official announcement / recap |
@@ -20,7 +21,7 @@ Checked November 30, 2026. Covers flagship annual events and major regional edit
 | Anthropic | 2026-06-10 | [Code with Claude Tokyo 2026](30-anthropic-code-with-claude-tokyo.md) | AI · Developer tools | Program / abstract |
 | Anthropic | 2026-05-19 | [Code with Claude London 2026](29-anthropic-code-with-claude-london.md) | AI · Developer tools | Program / abstract |
 | Anthropic | 2026-05-06 | [Code with Claude San Francisco](08-anthropic-code-with-claude-2026.md) | AI · Developer tools | Existing note |
-| CloudNative Days | 2026-11-18 → 2026-11-19 | [CloudNative Days Winter 2026](19-cloudnative-days-winter.md) | Cloud native · AI · Security | Program / abstract |
+| CloudNative Days | 2026-11-18 → 2026-11-19 | [CloudNative Days Winter 2026](19-cloudnative-days-winter.md) | Cloud native · AI · Security | Program and selected presenter slides |
 | CNCF / Linux Foundation | 2026-11-09 → 2026-11-12 | [KubeCon + CloudNativeCon North America](17-kubecon-na-2026.md) | Cloud native · AI · Security | Existing note |
 | CNCF / Linux Foundation | 2026-07-28 → 2026-07-30 | [KubeCon + CloudNativeCon Japan 2026](33-kubecon-japan.md) | Cloud native | Program / abstract |
 | GDG Tokyo (community) | 2026-11-29 | [GDG DevFest Tokyo 2026](32-gdg-devfest-tokyo.md) | AI · Developer tools | Program / abstract |
@@ -32,6 +33,7 @@ Checked November 30, 2026. Covers flagship annual events and major regional edit
 | Meta | 2026-09-23 → 2026-09-24 | [Meta Connect](12-meta-connect-2026.md) | Devices · AI | Existing note |
 | Microsoft | 2026-11-17 → 2026-11-20 | [Microsoft Ignite 2026](18-microsoft-ignite.md) | Cloud · AI · Security | Official announcement / recap |
 | Microsoft | 2026-06-02 → 2026-06-03 | [Microsoft Build](10-microsoft-build-2026.md) | Cloud · AI | Existing note |
+| Microsoft | 2026-03-24 | [Microsoft AI Tour Tokyo 2026](35-microsoft-ai-tour-tokyo.md) | Enterprise AI · Developer tools | Organizer archive verified |
 | NVIDIA | 2026-11-30 → 2026-12-03 | [NVIDIA GTC Washington, D.C. 2026](23-nvidia-gtc-dc.md) | AI infrastructure · Physical AI | Dates / preview only |
 | NVIDIA | 2026-10-20 → 2026-10-22 | [NVIDIA GTC Berlin 2026](21-nvidia-gtc-berlin.md) | AI infrastructure | Official announcement / recap |
 | NVIDIA | 2026-06-01 → 2026-06-04 | [NVIDIA GTC Taipei at COMPUTEX 2026](22-nvidia-gtc-taipei.md) | AI infrastructure | Program / abstract |

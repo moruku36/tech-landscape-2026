@@ -19,6 +19,8 @@ language: "ja"
 
 公式日程にはAIインフラやフィジカルAIが掲載され、公式の速報ページもある。基調講演の結果はこの時点で未確認。
 
+NVIDIAの現行日程では11月30日がワークショップ、12月1〜3日が会議・展示。12月1日の[Spotlight Sessions](https://www.nvidia.com/gtc/dc/spotlight-sessions/)は現行の予定であり、実施内容の確認ではない。
+
 ## 確認範囲
 
 会期後の成果や録画は未確認。

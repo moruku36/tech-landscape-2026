@@ -2,7 +2,7 @@
 event: "CloudNative Days Winter 2026"
 date: "2026-11-18 → 2026-11-19"
 organizer: "CloudNative Days"
-evidence_type: "program"
+evidence_type: "Program and selected presenter slides"
 primary_source: "https://cloudnativedays.jp/cndw2026"
 evidence_cutoff: "2026-11-30"
 last_verified: "2026-11-30"
@@ -13,7 +13,7 @@ language: "en"
 
 [日本語](19-cloudnative-days-winter.ja.md)
 
-**Evidence status:** Program / abstract
+**Evidence status:** Program and selected presenter slides
 
 ## What to read and why
 
@@ -26,6 +26,13 @@ language: "en"
 - Agent evaluation: use tool-call evidence, environment differences and regression over time, rather than final-answer matching alone.
 
 An implementation review should require tool receipts or artifacts instead of a claim that an action succeeded. The abstracts are not a review of the recordings or measurements.
+
+### Selected presenter slides (November 19 talks)
+
+- [Keigo Aoki's slides](https://speakerdeck.com/hoyo/ai-governance-mcp-proxy-otel) (posted November 18) distinguish access-restricted raw audit records from scrubbed routine analytics, and describe keeping SaaS tool access scoped to the user.
+- [Chikahisa Mikata's slides](https://speakerdeck.com/chmikata/20261119-cndw2026-artifactattestations) (posted November 17) tie an image digest to its producing workflow and distinguish that evidence from enforcement at deploy time. An attestation does not establish test correctness.
+
+The [organizer's talk directory](https://event.cloudnativedays.jp/cndw2026/talks) lists materials and replay status by session. These were slide checks, not full recording reviews.
 
 ## Evidence limit
 

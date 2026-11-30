@@ -19,6 +19,8 @@ language: "en"
 
 The official agenda covers infrastructure and physical AI, and NVIDIA has a rolling coverage page. No keynote outcome is asserted in this snapshot.
 
+NVIDIA lists workshops on November 30 and the conference and expo on December 1–3. The [December 1 Spotlight Sessions](https://www.nvidia.com/gtc/dc/spotlight-sessions/) page is agenda evidence, not a record of delivered remarks.
+
 ## Evidence limit
 
 Post-event results and recordings have not been verified.
