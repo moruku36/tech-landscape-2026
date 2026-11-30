@@ -18,6 +18,11 @@ Evidence cutoff: **2026-10-31**. Initial verification: **2026-11-07 (JST)**; lim
 
 Newest first. Dates are each source's **publication date** (reports) or **event dates** (conferences), taken from the notes' own frontmatter. Publication date is not the observation period — see the warning in [analysis/trend-timeline.md](analysis/trend-timeline.md).
 
+### 2026-11
+
+- 2026-11-15 to 2026-11-19 — [ACM CCS 2026](conferences/16-acm-ccs-2026.md) ([JA](conferences/16-acm-ccs-2026.ja.md))
+- 2026-11-09 to 2026-11-12 — [KubeCon + CloudNativeCon North America 2026](conferences/17-kubecon-na-2026.md) ([JA](conferences/17-kubecon-na-2026.ja.md))
+
 ### 2026-10
 
 - 2026-10-29 — [Cloudflare DDoS Threat Report Q3 2026](supplemental/10-cloudflare-ddos-q3-2026.md) ([JA](supplemental/10-cloudflare-ddos-q3-2026.ja.md))
@@ -97,6 +102,9 @@ Newest first. Dates are each source's **publication date** (reports) or **event 
 - AI-related evidence in the timeline: Akamai Agentic Threat Landscape (2026-09), Akamai Apps/APIs/AI (2026-03), Check Point (2026-01)
 
 ### Conferences
+
+- 2026-11-15 to 2026-11-19 — [ACM CCS 2026](conferences/16-acm-ccs-2026.md) ([JA](conferences/16-acm-ccs-2026.ja.md))
+- 2026-11-09 to 2026-11-12 — [KubeCon + CloudNativeCon North America 2026](conferences/17-kubecon-na-2026.md) ([JA](conferences/17-kubecon-na-2026.ja.md))
 
 Newest event start date first (venue-local dates). New AWS/Azure/GCP/OCI/OpenAI/Anthropic/Google/NVIDIA/Meta/GitHub notes are bilingual.
 

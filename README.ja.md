@@ -18,6 +18,11 @@ English version: [README.md](README.md)
 
 新しい順。日付は各ソースの**公開日**（レポート）または**開催日**（カンファレンス）で、各ノートのフロントマターから取っています。公開日と観測期間は別物です。注意点は [analysis/trend-timeline.md](analysis/trend-timeline.md) を参照してください。
 
+### 2026-11
+
+- 2026-11-15 to 2026-11-19 — [ACM CCS 2026](conferences/16-acm-ccs-2026.ja.md) ([EN](conferences/16-acm-ccs-2026.md))
+- 2026-11-09 to 2026-11-12 — [KubeCon + CloudNativeCon North America 2026](conferences/17-kubecon-na-2026.ja.md) ([EN](conferences/17-kubecon-na-2026.md))
+
 ### 2026-10
 
 - 2026-10-29 — [Cloudflare DDoS Threat Report Q3 2026](supplemental/10-cloudflare-ddos-q3-2026.ja.md) ([EN](supplemental/10-cloudflare-ddos-q3-2026.md))
@@ -97,6 +102,9 @@ English version: [README.md](README.md)
 - タイムライン内のAI関連エビデンス: Akamai Agentic Threat Landscape（2026-09）、Akamai Apps/APIs/AI（2026-03）、Check Point（2026-01）
 
 ### カンファレンス
+
+- 2026-11-15 to 2026-11-19 — [ACM CCS 2026](conferences/16-acm-ccs-2026.ja.md) ([EN](conferences/16-acm-ccs-2026.md))
+- 2026-11-09 to 2026-11-12 — [KubeCon + CloudNativeCon North America 2026](conferences/17-kubecon-na-2026.ja.md) ([EN](conferences/17-kubecon-na-2026.md))
 
 開催開始日の降順（新しいものが上、会場の現地日付）。AWS/Azure/GCP/OCI/OpenAI/Anthropic/Google/NVIDIA/Meta/GitHubの追加分は英日ペアです。
 

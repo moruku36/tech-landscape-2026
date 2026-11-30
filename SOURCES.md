@@ -50,6 +50,15 @@ See [English note](supplemental/09-japan-active-cyber-defense-2026.md) / [日本
 
 ## Conferences
 
+### Dated follow-up: 2026-11-30 (JST)
+
+Verified November conference material only; the October baseline below is unchanged as a historical snapshot. No incident-prevalence claims follow from these sources.
+
+| Event (local dates) | Material and dates | Notes |
+|---|---|---|
+| ACM CCS, 2026-11-15 to 19 | [Official program](https://www.sigsac.org/ccs/CCS2026/program/schedule.html), [author preprint](https://arxiv.org/abs/2606.07883) (June 5), [ACM publication record at Duke](https://scholars.duke.edu/publication/1925885) (Nov 15) | [EN](conferences/16-acm-ccs-2026.md) / [JA](conferences/16-acm-ccs-2026.ja.md) |
+| KubeCon NA, 2026-11-09 to 12 | [Official event page](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/), [SecurityCon post-event notice](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/co-located-events/open-source-securitycon/) (undated), [CNCF OpenShell announcement](https://www.cncf.io/blog/2026/11/10/welcoming-openshell-to-the-cncf-open-governance-to-secure-agentic-ai/) (Nov 10) | [EN](conferences/17-kubecon-na-2026.md) / [JA](conferences/17-kubecon-na-2026.ja.md) |
+
 ### Dated follow-up: 2026-10-31 (UTC)
 
 [English refresh](conferences/06-october-2026-refresh.md) / [日本語](conferences/06-october-2026-refresh.ja.md) records event dates, publication/file-update dates, material-access limits, and claim-level links. This is selective backfill plus a CCS schedule update, not a replacement date for the annual-report snapshot.
