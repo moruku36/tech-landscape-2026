@@ -10,6 +10,8 @@ English version: [README.md](README.md)
 
 ## まずここから
 
+- [2026年カンファレンスサーベイ](conferences/INDEX.ja.md)：主催別一覧・会期・公開資料・確認状況。
+
 - **月ごとに何が入ったか** → [時系列](#時系列タイムライン)
 - **テーマで読みたい** → [テーマ別に探す](#テーマ別に探す)
 - **全体として何が言えるか** → [2026年の中心命題](#2026年の中心命題)、[設計モデル](#設計モデル)、[横断分析](analysis/cross-report-trends.md)
@@ -20,6 +22,11 @@ English version: [README.md](README.md)
 
 ### 2026-11
 
+- 2026-11-30 → 2026-12-04 — [AWS re:Invent 2026](conferences/20-aws-reinvent.ja.md) ([EN](conferences/20-aws-reinvent.md)) — 会期・事前情報のみ
+- 2026-11-30 → 2026-12-03 — [NVIDIA GTC Washington, D.C. 2026](conferences/23-nvidia-gtc-dc.ja.md) ([EN](conferences/23-nvidia-gtc-dc.md)) — 会期・事前情報のみ
+- 2026-11-29 — [GDG DevFest Tokyo 2026](conferences/32-gdg-devfest-tokyo.ja.md) ([EN](conferences/32-gdg-devfest-tokyo.md))
+- 2026-11-18 → 2026-11-19 — [CloudNative Days Winter 2026](conferences/19-cloudnative-days-winter.ja.md) ([EN](conferences/19-cloudnative-days-winter.md))
+- 2026-11-17 → 2026-11-20 — [Microsoft Ignite 2026](conferences/18-microsoft-ignite.ja.md) ([EN](conferences/18-microsoft-ignite.md))
 - 2026-11-15 to 2026-11-19 — [ACM CCS 2026](conferences/16-acm-ccs-2026.ja.md) ([EN](conferences/16-acm-ccs-2026.md))
 - 2026-11-09 to 2026-11-12 — [KubeCon + CloudNativeCon North America 2026](conferences/17-kubecon-na-2026.ja.md) ([EN](conferences/17-kubecon-na-2026.md))
 

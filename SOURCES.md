@@ -50,6 +50,8 @@ See [English note](supplemental/09-japan-active-cyber-defense-2026.md) / [日本
 
 ## Conferences
 
+[Expanded conference survey](conferences/INDEX.md) / [日本語](conferences/INDEX.ja.md) covers cloud, AI, developer platforms and security. The paired notes identify primary materials and distinguish schedules, speaker abstracts and published announcements. Existing threat-report baselines are unchanged.
+
 ### Dated follow-up: 2026-11-30 (JST)
 
 Verified November conference material only; the October baseline below is unchanged as a historical snapshot. No incident-prevalence claims follow from these sources.
