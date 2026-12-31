@@ -8,7 +8,11 @@ English version: [README.md](README.md)
 
 エビデンスの締切日: **2026-10-31**。初回確認日: **2026-11-07（JST）**、限定的な追加確認: **2026-11-08（JST）**。公開に向けた保守記述を **2026-11-09（JST）** に確認しました。これは新たな出典の全面監査ではありません。新規資料は[10月更新記録](analysis/october-2026-refresh.ja.md)と[検証台帳](SOURCE-VERIFICATION-2026-10.md)を参照。既存分析の基準日は個別に保持します。
 
+カンファレンス個別追補：**2026-12-31（JST）**。12月の選定資料のみの追加確認であり、10月の年次レポート締切・既存分析の基準日は変更しない。
+
 ## まずここから
+
+- [2026年カンファレンスサーベイ](conferences/INDEX.ja.md)：主催別一覧・会期・公開資料・確認状況。
 
 - **月ごとに何が入ったか** → [時系列](#時系列タイムライン)
 - **テーマで読みたい** → [テーマ別に探す](#テーマ別に探す)
@@ -17,6 +21,21 @@ English version: [README.md](README.md)
 ## 時系列（タイムライン）
 
 新しい順。日付は各ソースの**公開日**（レポート）または**開催日**（カンファレンス）で、各ノートのフロントマターから取っています。公開日と観測期間は別物です。注意点は [analysis/trend-timeline.md](analysis/trend-timeline.md) を参照してください。
+
+### 2026-12
+
+- 2026-12-27 → 2026-12-30 — [40C3: Model Citizens](conferences/37-ccc-40c3.ja.md) ([EN](conferences/37-ccc-40c3.md))
+- 2026-12-07 → 2026-12-10 — [Black Hat Europe 2026](conferences/38-black-hat-europe-2026.ja.md) ([EN](conferences/38-black-hat-europe-2026.md))
+
+### 2026-11
+
+- 2026-11-30 → 2026-12-04 — [AWS re:Invent 2026](conferences/20-aws-reinvent.ja.md) ([EN](conferences/20-aws-reinvent.md)) — 公式セキュリティ発表（一部）
+- 2026-11-30 → 2026-12-03 — [NVIDIA GTC Washington, D.C. 2026](conferences/23-nvidia-gtc-dc.ja.md) ([EN](conferences/23-nvidia-gtc-dc.md)) — 会期・事前情報のみ
+- 2026-11-29 — [GDG DevFest Tokyo 2026](conferences/32-gdg-devfest-tokyo.ja.md) ([EN](conferences/32-gdg-devfest-tokyo.md))
+- 2026-11-18 → 2026-11-19 — [CloudNative Days Winter 2026](conferences/19-cloudnative-days-winter.ja.md) ([EN](conferences/19-cloudnative-days-winter.md))
+- 2026-11-17 → 2026-11-20 — [Microsoft Ignite 2026](conferences/18-microsoft-ignite.ja.md) ([EN](conferences/18-microsoft-ignite.md))
+- 2026-11-15 to 2026-11-19 — [ACM CCS 2026](conferences/16-acm-ccs-2026.ja.md) ([EN](conferences/16-acm-ccs-2026.md))
+- 2026-11-09 to 2026-11-12 — [KubeCon + CloudNativeCon North America 2026](conferences/17-kubecon-na-2026.ja.md) ([EN](conferences/17-kubecon-na-2026.md))
 
 ### 2026-10
 
@@ -97,6 +116,12 @@ English version: [README.md](README.md)
 - タイムライン内のAI関連エビデンス: Akamai Agentic Threat Landscape（2026-09）、Akamai Apps/APIs/AI（2026-03）、Check Point（2026-01）
 
 ### カンファレンス
+
+- 2026-12-27 → 2026-12-30 — [40C3: Model Citizens](conferences/37-ccc-40c3.ja.md) ([EN](conferences/37-ccc-40c3.md))
+- 2026-12-07 → 2026-12-10 — [Black Hat Europe 2026](conferences/38-black-hat-europe-2026.ja.md) ([EN](conferences/38-black-hat-europe-2026.md))
+- 2026-11-30 → 2026-12-04 — [AWS re:Invent 2026](conferences/20-aws-reinvent.ja.md) ([EN](conferences/20-aws-reinvent.md))
+- 2026-11-15 to 2026-11-19 — [ACM CCS 2026](conferences/16-acm-ccs-2026.ja.md) ([EN](conferences/16-acm-ccs-2026.md))
+- 2026-11-09 to 2026-11-12 — [KubeCon + CloudNativeCon North America 2026](conferences/17-kubecon-na-2026.ja.md) ([EN](conferences/17-kubecon-na-2026.md))
 
 開催開始日の降順（新しいものが上、会場の現地日付）。AWS/Azure/GCP/OCI/OpenAI/Anthropic/Google/NVIDIA/Meta/GitHubの追加分は英日ペアです。
 

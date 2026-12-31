@@ -16,6 +16,10 @@ This repository is designed as a dated research snapshot with reproducible sourc
 7. Prefer stable official documentation for cloud-control examples.
 8. When adding a conference, distinguish official program evidence from community-maintained indexes.
 
+## Conference survey scope
+
+Maintain the [English](conferences/INDEX.md) and [Japanese](conferences/INDEX.ja.md) indexes together. Cover flagship and major regional editions from the listed organizers, plus significant community and security conferences. Record event date, material publication date when known, verification date, and primary URL separately. Do not duplicate co-located tracks or mirrored keynotes; do not infer what was said from an agenda. Follow up on preview-only entries after the event, and retain prior evidentiary baselines.
+
 ## Report update checklist
 
 Use [reports/_template.md](reports/_template.md).
