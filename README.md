@@ -8,6 +8,8 @@ This repository started as a security-only landscape. It now also tracks AI topi
 
 Evidence cutoff: **2026-10-31**. Initial verification: **2026-11-07 (JST)**; limited follow-up checks: **2026-11-08 (JST)**. Publication-maintenance wording reviewed on **2026-11-09 (JST)**; this is not a new full source audit. See the [October refresh](analysis/october-2026-refresh.md) and [verification ledger](SOURCE-VERIFICATION-2026-10.md). Existing analysis baselines are retained individually.
 
+Conference-specific follow-up: **2026-12-31 (JST)**, selective December updates only; the October annual-report cutoff and historical synthesis are unchanged.
+
 ## Start here
 
 - [2026 conference survey](conferences/INDEX.md) — organizer index, event dates, source material and evidence status.
@@ -20,9 +22,14 @@ Evidence cutoff: **2026-10-31**. Initial verification: **2026-11-07 (JST)**; lim
 
 Newest first. Dates are each source's **publication date** (reports) or **event dates** (conferences), taken from the notes' own frontmatter. Publication date is not the observation period — see the warning in [analysis/trend-timeline.md](analysis/trend-timeline.md).
 
+### 2026-12
+
+- 2026-12-27 → 2026-12-30 — [40C3: Model Citizens](conferences/37-ccc-40c3.md) ([JA](conferences/37-ccc-40c3.ja.md))
+- 2026-12-07 → 2026-12-10 — [Black Hat Europe 2026](conferences/38-black-hat-europe-2026.md) ([JA](conferences/38-black-hat-europe-2026.ja.md))
+
 ### 2026-11
 
-- 2026-11-30 → 2026-12-04 — [AWS re:Invent 2026](conferences/20-aws-reinvent.md) ([JA](conferences/20-aws-reinvent.ja.md)) — Dates / preview only
+- 2026-11-30 → 2026-12-04 — [AWS re:Invent 2026](conferences/20-aws-reinvent.md) ([JA](conferences/20-aws-reinvent.ja.md)) — Selected vendor security announcements
 - 2026-11-30 → 2026-12-03 — [NVIDIA GTC Washington, D.C. 2026](conferences/23-nvidia-gtc-dc.md) ([JA](conferences/23-nvidia-gtc-dc.ja.md)) — Dates / preview only
 - 2026-11-29 — [GDG DevFest Tokyo 2026](conferences/32-gdg-devfest-tokyo.md) ([JA](conferences/32-gdg-devfest-tokyo.ja.md))
 - 2026-11-18 → 2026-11-19 — [CloudNative Days Winter 2026](conferences/19-cloudnative-days-winter.md) ([JA](conferences/19-cloudnative-days-winter.ja.md))
@@ -110,6 +117,9 @@ Newest first. Dates are each source's **publication date** (reports) or **event 
 
 ### Conferences
 
+- 2026-12-27 → 2026-12-30 — [40C3: Model Citizens](conferences/37-ccc-40c3.md) ([JA](conferences/37-ccc-40c3.ja.md))
+- 2026-12-07 → 2026-12-10 — [Black Hat Europe 2026](conferences/38-black-hat-europe-2026.md) ([JA](conferences/38-black-hat-europe-2026.ja.md))
+- 2026-11-30 → 2026-12-04 — [AWS re:Invent 2026](conferences/20-aws-reinvent.md) ([JA](conferences/20-aws-reinvent.ja.md))
 - 2026-11-15 to 2026-11-19 — [ACM CCS 2026](conferences/16-acm-ccs-2026.md) ([JA](conferences/16-acm-ccs-2026.ja.md))
 - 2026-11-09 to 2026-11-12 — [KubeCon + CloudNativeCon North America 2026](conferences/17-kubecon-na-2026.md) ([JA](conferences/17-kubecon-na-2026.ja.md))
 
