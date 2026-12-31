@@ -2,11 +2,11 @@
 
 [日本語](INDEX.ja.md) · [Repository overview](../README.md)
 
-Checked November 30, 2026. Covers flagship annual events and major regional editions relevant to cloud, AI and developer infrastructure. Routine webinars and small meetups are out of scope. This is not a comprehensive review of every session.
+November 30, 2026 baseline; selected December security follow-up checked December 31 JST. Covers flagship annual events and major regional editions relevant to cloud, AI and developer infrastructure. Routine webinars and small meetups are out of scope. This is not a comprehensive review of every session.
 
 - In 2026 re:Inforce is part of re:Invent, not a separate conference.
 - The 2025 LlamaCon announcement is verified; a 2026 edition was not verified. [Meta](https://www.meta.com/blog/connect-2025-llamacon-save-the-date/)
-- For re:Invent and GTC Washington, D.C., this snapshot records dates and preview material only. Add announcements and recordings after the events.
+- re:Invent now includes selected December announcements. GTC Washington, D.C. retains its preview-only status in this security-focused update.
 
 | Organizer | Local dates | Note | Topics | Evidence |
 |---|---|---|---|---|
@@ -15,12 +15,14 @@ Checked November 30, 2026. Covers flagship annual events and major regional edit
 | Amazon | 2026-09-28 → 2026-09-30 | [Amazon Ads unBoxed 2026](27-amazon-unboxed.md) | Advertising · AI | Official announcement / recap |
 | Amazon | 2026-09-22 → 2026-09-24 | [Amazon Accelerate 2026](26-amazon-accelerate.md) | Commerce · AI | Official announcement / recap |
 | Amazon | 2026-06 | [Amazon Delivering the Future 2026](34-amazon-delivering-the-future.md) | Robotics · Logistics | Official announcement / recap |
-| Amazon / AWS | 2026-11-30 → 2026-12-04 | [AWS re:Invent 2026](20-aws-reinvent.md) | Cloud · AI · Security | Dates / preview only |
+| Amazon / AWS | 2026-11-30 → 2026-12-04 | [AWS re:Invent 2026](20-aws-reinvent.md) | Cloud · AI · Security | Official announcements |
 | Amazon / AWS | 2026-06-25 → 2026-06-26 | [AWS Summit Japan 2026](25-aws-summit-japan.md) | Cloud · AI · Resilience | Official announcement / recap |
 | Amazon / AWS | 2026-06-10 | [AWS Summit Los Angeles](11-aws-summit-la-2026.md) | Cloud · AI | Existing note |
 | Anthropic | 2026-06-10 | [Code with Claude Tokyo 2026](30-anthropic-code-with-claude-tokyo.md) | AI · Developer tools | Program / abstract |
 | Anthropic | 2026-05-19 | [Code with Claude London 2026](29-anthropic-code-with-claude-london.md) | AI · Developer tools | Program / abstract |
 | Anthropic | 2026-05-06 | [Code with Claude San Francisco](08-anthropic-code-with-claude-2026.md) | AI · Developer tools | Existing note |
+| Black Hat | 2026-12-07 → 2026-12-10 | [Black Hat Europe](38-black-hat-europe-2026.md) | Security · AI | Organizer recap |
+| Chaos Computer Club | 2026-12-27 → 2026-12-30 | [40C3: Model Citizens](37-ccc-40c3.md) | Security · AI · Privacy | Recording pages / abstracts |
 | CloudNative Days | 2026-11-18 → 2026-11-19 | [CloudNative Days Winter 2026](19-cloudnative-days-winter.md) | Cloud native · AI · Security | Program and selected presenter slides |
 | CNCF / Linux Foundation | 2026-11-09 → 2026-11-12 | [KubeCon + CloudNativeCon North America](17-kubecon-na-2026.md) | Cloud native · AI · Security | Existing note |
 | CNCF / Linux Foundation | 2026-07-28 → 2026-07-30 | [KubeCon + CloudNativeCon Japan 2026](33-kubecon-japan.md) | Cloud native | Program / abstract |
@@ -45,4 +47,4 @@ Checked November 30, 2026. Covers flagship annual events and major regional edit
 ## Existing security conference coverage
 
 - [RSAC](01-rsac-2026.md), [Black Hat USA](02-black-hat-usa-2026.md), [DEF CON](03-def-con-34.md), [FIRST CTI](04-first-cti-2026.md), [FIRSTCON](05-firstcon26.md)
-- [USENIX Security / IEEE S&P / NDSS / CCC](06-october-2026-refresh.md)
+- [USENIX Security / IEEE S&P / NDSS / CCC (October historical snapshot)](06-october-2026-refresh.md); 40C3 follow-up is indexed above.
