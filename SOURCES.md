@@ -50,6 +50,16 @@ See [English note](supplemental/09-japan-active-cyber-defense-2026.md) / [日本
 
 ## Conferences
 
+### Dated follow-up: 2026-12-31 (JST) / 12月個別追補
+
+Selective security conference materials; the October/November snapshots remain historical. Event dates are local; source dates below are publication dates where stated or identified talk dates, not assumed upload dates. / 会期は現地日付。公開日と講演日を区別した選定資料の確認。
+
+| Event | Verified primary material | Bilingual notes |
+|---|---|---|
+| 40C3, 2026-12-27 to 30 | [Event](https://events.ccc.de/congress/2026/infos/), [media archive](https://media.ccc.de/c/40c3), [Firefox talk](https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms) (Dec 30), [messaging talk](https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co) (Dec 27), [USENIX paper](https://www.usenix.org/conference/usenixsecurity26/presentation/gegenhuber) (August proceedings) | [EN](conferences/37-ccc-40c3.md) / [JA](conferences/37-ccc-40c3.ja.md) |
+| Black Hat Europe, 2026-12-07 to 10 | [Event](https://blackhat.com/europe/), [recap](https://blackhat.com/html/press/2026-12-14.html) (Dec 14), [materials policy](https://blackhat.com/europe/briefings.html), [schedule](https://blackhat.com/europe/briefings/schedule/) (individual files unverified) | [EN](conferences/38-black-hat-europe-2026.md) / [JA](conferences/38-black-hat-europe-2026.ja.md) |
+| AWS re:Invent, 2026-11-30 to 12-04 | [AWS security announcements](https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/) (Dec 1), [workload identity preview](https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/) (Dec 4) | [EN](conferences/20-aws-reinvent.md) / [JA](conferences/20-aws-reinvent.ja.md) |
+
 [Expanded conference survey](conferences/INDEX.md) / [日本語](conferences/INDEX.ja.md) covers cloud, AI, developer platforms and security. The paired notes identify primary materials and distinguish schedules, speaker abstracts and published announcements. Existing threat-report baselines are unchanged.
 
 ### Dated follow-up: 2026-11-30 (JST)
